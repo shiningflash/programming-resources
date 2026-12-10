@@ -94,6 +94,7 @@
 🌟 **More places to learn and practice coding:**
 - 🔥 **[LeetCode](https://leetcode.com/)** – Best for **coding interviews**.
 - 🚀 **[Project-Based Learning (GitHub)](https://github.com/practical-tutorials/project-based-learning)** – Learn by **building real-world projects**.
+- 📘 **[Preserve Large Numbers and Identifiers in JSON](https://bestjson.com/learn/json-large-numbers)** – Learn JavaScript number-precision limits and safe representations for JSON identifiers.
 - 🎓 **[MIT 6.824 – Distributed Systems](https://pdos.csail.mit.edu/6.824/)** – Learn **distributed computing**.
 
 ---
